@@ -1,3 +1,7 @@
+## 2.1.4 - Settings Checkbox Fix
+
+- Fixed an error that could occur when opening the settings on Retail and WoW Forever.
+
 ## 2.1.3 - Translation Update
 
 - Added missing translations for the pending combat and key conflict messages in German, Spanish, Italian, Portuguese, Russian, Korean, and Chinese.
