@@ -1,7 +1,7 @@
 ## Interface: 120100, 120007, 120005, 120001, 50504, 38002, 38001, 20506, 20505, 11509, 11508, 16001, 120105, 120107
 ## Title: |cFF74D06CPVPTabTarget|r
 ## Notes: Smart TAB targeting! Automatically switches between targeting players-only (PvP) or all enemies (PvE) based on your current zone.
-## Version: 2.1.2
+## Version: 2.1.3
 ## Author: Anahkas
 ## SavedVariables: PVPTabTargetDB
 ## SavedVariablesPerCharacter: PVPTabTargetSettings

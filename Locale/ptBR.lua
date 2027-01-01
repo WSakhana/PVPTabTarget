@@ -75,6 +75,9 @@ L["tooltip_prev_target"] = "Alvo anterior:"
 -- Messages
 L["msg_override"] = "[Substituição] Selecionando agora:"
 L["msg_combat_error"] = "Não é possível abrir as configurações durante o combate!"
+L["pending_combat"] = "Alterações pendentes até o fim do combate"
+L["msg_pending_combat"] = "As alterações estão na fila e serão aplicadas quando o combate terminar."
+L["msg_key_conflict"] = "Conflito de tecla: %s já está atribuída a %s."
 L["msg_settings_unavailable"] = "Painel de configurações não disponível."
 
 -- Minimap tooltip

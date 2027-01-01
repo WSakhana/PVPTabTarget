@@ -75,6 +75,9 @@ L["tooltip_prev_target"] = "Bersaglio precedente:"
 -- Messages
 L["msg_override"] = "[Sostituzione] Selezionando ora:"
 L["msg_combat_error"] = "Impossibile aprire le impostazioni durante il combattimento!"
+L["pending_combat"] = "Modifiche in sospeso fino alla fine del combattimento"
+L["msg_pending_combat"] = "Le modifiche sono in coda e verranno applicate alla fine del combattimento."
+L["msg_key_conflict"] = "Conflitto di tasti: %s è già assegnato a %s."
 L["msg_settings_unavailable"] = "Pannello impostazioni non disponibile."
 
 -- Minimap tooltip

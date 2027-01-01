@@ -75,6 +75,9 @@ L["tooltip_prev_target"] = "上一個目標："
 -- Messages
 L["msg_override"] = "[覆蓋] 目前選取："
 L["msg_combat_error"] = "無法在戰鬥中開啟設定！"
+L["pending_combat"] = "變更將在戰鬥結束後生效"
+L["msg_pending_combat"] = "變更已加入佇列，將在戰鬥結束後套用。"
+L["msg_key_conflict"] = "按鍵衝突：%s 已綁定到 %s。"
 L["msg_settings_unavailable"] = "設定面板不可用。"
 
 -- Minimap tooltip

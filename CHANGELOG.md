@@ -1,3 +1,7 @@
+## 2.1.3 - Translation Update
+
+- Added missing translations for the pending combat and key conflict messages in German, Spanish, Italian, Portuguese, Russian, Korean, and Chinese.
+
 ## 2.1.2 - Current Classic Patch Compatibility
 
 - Updated compatibility for Classic Era 1.15.9, Burning Crusade Classic 2.5.6 and Titan Reforged 3.80.2.

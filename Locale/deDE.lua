@@ -75,6 +75,9 @@ L["tooltip_prev_target"] = "Vorheriges Ziel:"
 -- Messages
 L["msg_override"] = "[Überschreibung] Aktuelles Ziel:"
 L["msg_combat_error"] = "Einstellungen können im Kampf nicht geöffnet werden!"
+L["pending_combat"] = "Änderungen ausstehend, bis der Kampf endet"
+L["msg_pending_combat"] = "Änderungen wurden vorgemerkt und werden nach Kampfende angewendet."
+L["msg_key_conflict"] = "Tastenkonflikt: %s ist bereits %s zugewiesen."
 L["msg_settings_unavailable"] = "Einstellungsfenster nicht verfügbar."
 
 -- Minimap tooltip

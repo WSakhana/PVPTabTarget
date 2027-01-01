@@ -75,6 +75,9 @@ L["tooltip_prev_target"] = "이전 대상:"
 -- Messages
 L["msg_override"] = "[임시 변경] 현재 선택:"
 L["msg_combat_error"] = "전투 중에는 설정을 열 수 없습니다!"
+L["pending_combat"] = "전투가 끝날 때까지 변경 사항 대기 중"
+L["msg_pending_combat"] = "변경 사항이 대기 중이며 전투가 끝나면 적용됩니다."
+L["msg_key_conflict"] = "단축키 충돌: %s 키는 이미 %s에 지정되어 있습니다."
 L["msg_settings_unavailable"] = "설정 패널을 사용할 수 없습니다."
 
 -- Minimap tooltip
